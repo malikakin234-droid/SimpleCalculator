@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D1A"
+    android:fitsSystemWindows="true"
+    tools:context=".ScientificActivity">
+
+    <!-- Back button top left -->
+    <Button
+        android:id="@+id/sBtnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_margin="16dp"
+        android:text="BASIC"
+        android:textColor="#00FFB2"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:background="@drawable/btn_bg"
+        android:backgroundTint="#1A1A35"
+        android:paddingHorizontal="20dp"
+        android:stateListAnimator="@null"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Expression line -->
+    <TextView
+        android:id="@+id/sciExpression"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="8dp"
+        android:text=""
+        android:textColor="#4A4A7A"
+        android:textSize="18sp"
+        android:maxLines="1"
+        android:ellipsize="start"
+        app:layout_constraintBottom_toTopOf="@id/sciDisplay"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Main result display -->
+    <TextView
+        android:id="@+id/sciDisplay"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:paddingHorizontal="24dp"
+        android:paddingBottom="16dp"
+        android:text="0"
+        android:textColor="#FFFFFF"
+        android:textSize="48sp"
+        android:fontFamily="monospace"
+        android:maxLines="1"
+        android:ellipsize="start"
+        app:layout_constraintBottom_toTopOf="@id/divider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Divider -->
+    <View
+        android:id="@+id/divider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#2A2A5A"
+        android:layout_marginHorizontal="16dp"
+        app:layout_constraintBottom_toTopOf="@id/scrollGrid"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ScrollView
+        android:id="@+id/scrollGrid"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <GridLayout
+            android:id="@+id/sciButtonGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="5"
+            android:padding="4dp">
+
+            <!-- Row 1: Trig -->
+            <Button android:id="@+id/sBtnSin"   style="@style/BtnSci" android:text="sin" />
+            <Button android:id="@+id/sBtnCos"   style="@style/BtnSci" android:text="cos" />
+            <Button android:id="@+id/sBtnTan"   style="@style/BtnSci" android:text="tan" />
+            <Button android:id="@+id/sBtnLog"   style="@style/BtnSci" android:text="log" />
+            <Button android:id="@+id/sBtnLn"    style="@style/BtnSci" android:text="ln" />
+
+            <!-- Row 2: Inverse Trig -->
+            <Button android:id="@+id/sBtnAsin"  style="@style/BtnSci" android:text="asin" />
+            <Button android:id="@+id/sBtnAcos"  style="@style/BtnSci" android:text="acos" />
+            <Button android:id="@+id/sBtnAtan"  style="@style/BtnSci" android:text="atan" />
+            <Button android:id="@+id/sBtnSqrt"  style="@style/BtnSci" android:text="√" />
+            <Button android:id="@+id/sBtnFact"  style="@style/BtnSci" android:text="n!" />
+
+            <!-- Row 3: Hyperbolic & Powers -->
+            <Button android:id="@+id/sBtnSinh"  style="@style/BtnSci" android:text="sinh" />
+            <Button android:id="@+id/sBtnCosh"  style="@style/BtnSci" android:text="cosh" />
+            <Button android:id="@+id/sBtnTanh"  style="@style/BtnSci" android:text="tanh" />
+            <Button android:id="@+id/sBtnSquare" style="@style/BtnSci" android:text="x²" />
+            <Button android:id="@+id/sBtnPow"    style="@style/BtnSci" android:text="xʸ" />
+
+            <!-- Row 4: Constants & Combinations -->
+            <Button android:id="@+id/sBtnPi"    style="@style/BtnSci" android:text="π" />
+            <Button android:id="@+id/sBtnE"     style="@style/BtnSci" android:text="e" />
+            <Button android:id="@+id/sBtnNcr"   style="@style/BtnSci" android:text="nCr" />
+            <Button android:id="@+id/sBtnNpr"   style="@style/BtnSci" android:text="nPr" />
+            <Button android:id="@+id/sBtnClear" style="@style/BtnFunctionSci" android:text="C" />
+
+            <!-- Row 5: Numbers 7-9 & Ops -->
+            <Button android:id="@+id/sBtn7"     style="@style/BtnNumberSci" android:text="7" />
+            <Button android:id="@+id/sBtn8"     style="@style/BtnNumberSci" android:text="8" />
+            <Button android:id="@+id/sBtn9"     style="@style/BtnNumberSci" android:text="9" />
+            <Button android:id="@+id/sBtnDivide" style="@style/BtnOperatorSci" android:text="÷" />
+            <Button android:id="@+id/sBtnBackspace" style="@style/BtnFunctionSci" android:text="⌫" />
+
+            <!-- Row 6: Numbers 4-6 & Ops -->
+            <Button android:id="@+id/sBtn4"     style="@style/BtnNumberSci" android:text="4" />
+            <Button android:id="@+id/sBtn5"     style="@style/BtnNumberSci" android:text="5" />
+            <Button android:id="@+id/sBtn6"     style="@style/BtnNumberSci" android:text="6" />
+            <Button android:id="@+id/sBtnMultiply" style="@style/BtnOperatorSci" android:text="×" />
+            <Button android:id="@+id/sBtnSign"   style="@style/BtnFunctionSci" android:text="+/-" />
+
+            <!-- Row 7: Numbers 1-3 & Ops -->
+            <Button android:id="@+id/sBtn1"     style="@style/BtnNumberSci" android:text="1" />
+            <Button android:id="@+id/sBtn2"     style="@style/BtnNumberSci" android:text="2" />
+            <Button android:id="@+id/sBtn3"     style="@style/BtnNumberSci" android:text="3" />
+            <Button android:id="@+id/sBtnMinus"  style="@style/BtnOperatorSci" android:text="−" />
+            <Button android:id="@+id/sBtnEquals" style="@style/BtnEqualsSci" android:text="=" />
+
+            <!-- Row 8: 0, Dot, Plus -->
+            <Button android:id="@+id/sBtn0"     style="@style/BtnNumberSci" android:text="0" />
+            <Button android:id="@+id/sBtnDot"   style="@style/BtnNumberSci" android:text="." />
+            <Button android:id="@+id/sBtnPlus"  style="@style/BtnOperatorSci" android:text="+" />
+
+        </GridLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Glow/Shadow effect for the splash -->
+    <path
+        android:fillColor="#1A1A35"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+
+    <!-- Calculator Icon -->
+    <path
+        android:fillColor="#0D0D1A"
+        android:pathData="M34,29h40c2.2,0 4,1.8 4,4v42c0,2.2 -1.8,4 -4,4h-40c-2.2,0 -4,-1.8 -4,-4v-42c0,-2.2 1.8,-4 4,-4z" />
+
+    <!-- Screen -->
+    <path
+        android:fillColor="#00FFB2"
+        android:pathData="M38,35h32v8h-32z" />
+
+    <!-- Buttons -->
+    <group android:translateX="38" android:translateY="48">
+        <path android:fillColor="#7B2FBE" android:pathData="M0,0h6v6h-6z" />
+        <path android:fillColor="#7B2FBE" android:translateX="13" android:pathData="M0,0h6v6h-6z" />
+        <path android:fillColor="#00FFB2" android:translateX="26" android:pathData="M0,0h6v6h-6z" />
+
+        <path android:fillColor="#FFFFFF" android:translateY="10" android:pathData="M0,0h6v6h-6z" />
+        <path android:fillColor="#FFFFFF" android:translateX="13" android:translateY="10" android:pathData="M0,0h6v6h-6z" />
+        <path android:fillColor="#7B2FBE" android:translateX="26" android:translateY="10" android:pathData="M0,0h6v6h-6z" />
+
+        <path android:fillColor="#FFFFFF" android:translateY="20" android:pathData="M0,0h6v6h-6z" />
+        <path android:fillColor="#FFFFFF" android:translateX="13" android:translateY="20" android:pathData="M0,0h6v6h-6z" />
+        <path android:fillColor="#00FFB2" android:translateX="26" android:translateY="20" android:pathData="M0,0h6v6h-6z" />
+    </group>
+
+</vector>
