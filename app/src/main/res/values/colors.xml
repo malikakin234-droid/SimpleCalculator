@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="bg_midnight">#0D0D1A</color>
+    <color name="btn_dark_navy">#1A1A35</color>
+    <color name="accent_mint">#00FFB2</color>
+    <color name="op_purple">#7B2FBE</color>
+    <color name="txt_expression">#4A4A7A</color>
+    <color name="txt_sci">#B3B3FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
 </resources>

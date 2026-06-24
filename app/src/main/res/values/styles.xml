@@ -9,7 +9,7 @@
         <item name="android:layout_gravity">fill_horizontal</item>
         <item name="android:layout_columnWeight">1</item>
         <item name="android:textSize">22sp</item>
-        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColor">@color/white</item>
         <item name="android:background">@drawable/btn_bg</item>
         <item name="android:stateListAnimator">@null</item>
         <item name="android:elevation">0dp</item>
@@ -24,7 +24,7 @@
         <item name="android:layout_gravity">fill_horizontal</item>
         <item name="android:layout_columnWeight">1</item>
         <item name="android:textSize">14sp</item>
-        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColor">@color/white</item>
         <item name="android:background">@drawable/btn_bg</item>
         <item name="android:stateListAnimator">@null</item>
         <item name="android:elevation">0dp</item>
@@ -35,56 +35,56 @@
 
     <!-- Number buttons — dark navy -->
     <style name="BtnNumber" parent="BtnBase">
-        <item name="android:backgroundTint">#1A1A35</item>
+        <item name="android:backgroundTint">@color/btn_dark_navy</item>
     </style>
 
     <style name="BtnNumberSci" parent="BtnSciBase">
-        <item name="android:backgroundTint">#1A1A35</item>
+        <item name="android:backgroundTint">@color/btn_dark_navy</item>
     </style>
 
     <!-- Function buttons (C, +/-, %) — slightly lighter navy, cyan text -->
     <style name="BtnFunction" parent="BtnBase">
-        <item name="android:backgroundTint">#1A1A35</item>
-        <item name="android:textColor">#00FFB2</item>
+        <item name="android:backgroundTint">@color/btn_dark_navy</item>
+        <item name="android:textColor">@color/accent_mint</item>
         <item name="android:textStyle">bold</item>
     </style>
 
     <style name="BtnFunctionSci" parent="BtnSciBase">
-        <item name="android:backgroundTint">#1A1A35</item>
-        <item name="android:textColor">#00FFB2</item>
+        <item name="android:backgroundTint">@color/btn_dark_navy</item>
+        <item name="android:textColor">@color/accent_mint</item>
         <item name="android:textStyle">bold</item>
     </style>
 
     <!-- Operator buttons (÷ × − +) — purple -->
     <style name="BtnOperator" parent="BtnBase">
-        <item name="android:backgroundTint">#7B2FBE</item>
+        <item name="android:backgroundTint">@color/op_purple</item>
         <item name="android:textSize">24sp</item>
     </style>
 
     <style name="BtnOperatorSci" parent="BtnSciBase">
-        <item name="android:backgroundTint">#7B2FBE</item>
+        <item name="android:backgroundTint">@color/op_purple</item>
         <item name="android:textSize">20sp</item>
     </style>
 
-    <!-- Equals button — mint/cyan, spans full row -->
+    <!-- Equals button — mint/cyan -->
     <style name="BtnEquals" parent="BtnBase">
-        <item name="android:backgroundTint">#00FFB2</item>
-        <item name="android:textColor">#0D0D1A</item>
+        <item name="android:backgroundTint">@color/accent_mint</item>
+        <item name="android:textColor">@color/bg_midnight</item>
         <item name="android:textSize">26sp</item>
         <item name="android:textStyle">bold</item>
     </style>
 
     <style name="BtnEqualsSci" parent="BtnSciBase">
-        <item name="android:backgroundTint">#00FFB2</item>
-        <item name="android:textColor">#0D0D1A</item>
+        <item name="android:backgroundTint">@color/accent_mint</item>
+        <item name="android:textColor">@color/bg_midnight</item>
         <item name="android:textSize">22sp</item>
         <item name="android:textStyle">bold</item>
     </style>
 
     <!-- Scientific Function buttons -->
     <style name="BtnSci" parent="BtnSciBase">
-        <item name="android:backgroundTint">#1A1A35</item>
-        <item name="android:textColor">#B3B3FF</item>
+        <item name="android:backgroundTint">@color/btn_dark_navy</item>
+        <item name="android:textColor">@color/txt_sci</item>
     </style>
 
 </resources>

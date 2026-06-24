@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">SimpleCalculator</string>
+    <string name="mode_basic">BASIC</string>
+    <string name="mode_sci">SCI</string>
+    <string name="error_div_zero">Cannot ÷ by 0</string>
+    <string name="error_math">Math Error</string>
+    <string name="error_domain">Domain Error</string>
+    <string name="error_undefined">Undefined</string>
 </resources>
